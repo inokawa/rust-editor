@@ -16,7 +16,7 @@
     "style-loader": "^4.0.0",
     "ts-loader": "^9.5.1",
     "typescript": "^6.0.0",
-    "wasm-pack": "0.15.0",
+    "wasm-pack": "0.15.2",
     "webpack": "^5.90.3",
     "webpack-cli": "^7.0.0",
     "webpack-dev-server": "^6.0.0"
